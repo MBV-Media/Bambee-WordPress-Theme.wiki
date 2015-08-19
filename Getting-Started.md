@@ -28,3 +28,4 @@ $ grunt --watch=1 --devMode=1
 - [Shortcodes](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Shortcodes)
 - [The Core data page](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/The-Core-data-page)
 - [The Global data page](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/the-Global-data-page)
+- [Customizing the comments template(s)](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Customizing-the-comments-template(s))
