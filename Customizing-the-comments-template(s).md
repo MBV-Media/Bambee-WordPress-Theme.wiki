@@ -29,3 +29,59 @@ public function __construct() {
     parent::__construct();
 }
 ```
+
+# Changing the commet form fields
+The prefered way of adding, deleting or modifying comment form fields is to use the `comment_form_default_fields` filter inside the `__construct` of the `Lib\CustomWebsite` class.
+```php
+public function __construct() {
+    add_filter( 'comment_form_default_fields', array( $this, '_alterCommentFormFields' ) );
+}
+
+/**
+ * Alter the comment form fields.
+ *
+ * @since 1.0.0
+ * @param array $fields
+ * @return array
+ */
+public function _alterCommentFormFields( $fields ) ) {
+    $fields['url'] = '';
+    return $fields;
+}
+```
+
+If you want to add a new comment form field, you also have to use the `comment_post` action hook inside the `__construct` of the `Lib\CustomWebsite` class.
+```php
+public function __construct() {
+    add_filter( 'comment_form_default_fields', array( $this, '_alterCommentFormFields' ) );
+    add_action( 'comment_post', array( $this, '_saveCommentMetaData' ) );
+}
+
+/**
+ * Alter the comment form fields.
+ *
+ * @since 1.0.0
+ * @param array $fields
+ * @return array
+ */
+public function _alterCommentFormFields( $fields ) ) {
+    $fields['title'] = '<p class="comment-form-title">' .
+            '<label for="title">' .
+            '<strong>' . __( 'Title', TextDomain ) . '</strong>' .
+            '</label>' .
+            '<input id="title" name="title" type="text" value="" size="30">' .
+            '</p>';
+    return $fields;
+}
+
+/**
+ * Save custom comment meta data.
+ *
+ * @since 1.0.0
+ * @param number $commentId
+ * @return void
+ */
+public function _saveCommentMetaData( $commentId ) {
+    add_comment_meta( $commentId, 'title', $_POST['title'] );
+}
+```
