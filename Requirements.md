@@ -4,6 +4,7 @@ To get started with the *Bambee-WordPress-Theme*, the following requirements nee
 - [bower](http://bower.io/)
 - [grunt](http://gruntjs.com/)
 - [composer](https://getcomposer.org/)
+- [Snarl](http://snarl.fullphat.net/) (for Windows < 8 only)
 
 For installation instructions, see the linked sites.
 
