@@ -23,6 +23,8 @@ $ grunt --watch=1 --devMode=1
 ## What's next?
 - [Installing new JS and CSS packages](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Installing-new-JS-and-CSS-packages)
 - [Enqueueing Scripts & Styles](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Enqueueing-Scripts-&-Styles)
+- [css directory structure](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/css-directory-structure)
+- [SASS mixin: bambee sprite](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/SASS-mixin:-bambee-sprite)
 - [Changing the post thumbnail size](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Changing-the-post-thumbnail-size)
 - [Registering a new nav menu](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Registering-a-new-nav-menu)
 - [Shortcodes](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Shortcodes)
