@@ -60,7 +60,7 @@ Installed packages are located in the `bower_components` directory.
     - bower.json
     - package.json
 
-You could either make use of them by enqueueing them, one by one, with the *Bambee-WordPress-Theme*s [enqueue properties](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/enqueueing-scripts--styles), or, even better, by concatenating them into the the `js/vendor.min.js` (for JS) or `css/vendor.min.css` (for CSS) file. 
+You could either make use of them by enqueueing them, one by one, with the *Bambee-WordPress-Theme*s [enqueue properties](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Enqueueing-Scripts-&-Styles), or, even better, by concatenating them into the the `js/vendor.min.js` (for JS) or `css/vendor.min.css` (for CSS) file. 
 
 To do so, open the `Gruntfile.coffee`, go to the `uglify` (for JS) or `cssmin` (for CSS) task configuration and add the path to the package file you want to use to the belonging array.
 
