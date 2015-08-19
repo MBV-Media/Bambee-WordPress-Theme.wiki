@@ -9,4 +9,4 @@ For installation instructions, see the linked sites.
 
 ***
 
-If you have everythin installed, you can head over to the [Getting Started Guide &rarr;](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/getting-started).
+If you have everything installed, you can head over to the [Getting Started Guide &rarr;](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/getting-started).
