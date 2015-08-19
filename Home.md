@@ -1,4 +1,4 @@
-# What is Bambee-WordPress-Theme?
+# What is the Bambee-WordPress-Theme?
 
 The *Bambee-WordPress-Theme* is the result of our daily work with building premium WordPress themes.
 It's build using modern web technologies like SASS, CoffeeScript, Composer, Bower and Grunt.
