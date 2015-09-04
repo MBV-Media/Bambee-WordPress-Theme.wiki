@@ -4,6 +4,7 @@ By default, there are tree core data fields availables:
 - address
 - email
 - phone
+- googleTrackingCode
 
 If you want to customize the core data fields, use the `coreDataFields` property of the `Inc\BambeeAdmin` class.
 This can be done in the `Lib\CustomAdmin` class inside the `__construct`, right before the `parent::__construct()` call.
