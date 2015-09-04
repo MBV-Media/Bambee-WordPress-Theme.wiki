@@ -10,12 +10,11 @@ Like a real gentleman, Yeoman will ask you some questions about the theme you ar
 The get you developement started, run the `grunt` command.
 
 The default Grunt task can be configured with the following options:
-- `--watch` Start the [watch](https://github.com/gruntjs/grunt-contrib-watch) as the last task and listens for changes in your source files.
-- `--devMode` Create source maps for your minified `.css` and `.js` files.
+- `--devMode` Create source maps for your minified `.css` and `.js` files and start the [watch](https://github.com/gruntjs/grunt-contrib-watch) as the last task and listens for changes in your source files.
 
 Example usage:
 ```
-$ grunt --watch=1 --devMode=1
+$ grunt --devMode
 ```
 
 ***
