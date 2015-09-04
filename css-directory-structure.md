@@ -1,11 +1,9 @@
 The sub-direcotries inside the `css` directory has a very modular approach, seperating the stylesheets, thanks to SASS `@import`, into induvidual files.
 
 - css
-  - admin - CSS only for wp-admin area. Same structure as the css directory
   - modules - Common modules
     - _all.scss - Imports all modules
     - _colors.scss - Predefined color variables. Add more if needed.
-    - _bambee-sprite.scss - Mixin for easy sprite usage. See [SASS mixin: bambee-sprite](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/sass-mixin:-bambee-sprite)
   - partials - Partials, here lives most of the CSS
     - _base.scss - Imports for all mixins + global project variables
   - vendor - CSS from other projects
