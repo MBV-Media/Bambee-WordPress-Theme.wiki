@@ -50,6 +50,7 @@ $ bower install package-name#version
 ```
 
 # Embedding packages
+
 Installed packages are located in the `bower_components` directory.
 - bower_components
   - foundation
@@ -62,9 +63,22 @@ Installed packages are located in the `bower_components` directory.
 
 You could either make use of them by enqueueing them, one by one, with the *Bambee-WordPress-Theme*s [enqueue properties](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Enqueueing-Scripts-&-Styles), or, even better, by concatenating them into the the `js/vendor.min.js` (for JS) or `css/vendor.min.css` (for CSS) file. 
 
-To do so, open the `Gruntfile.coffee`, go to the `uglify` (for JS) or `cssmin` (for CSS) task configuration and add the path to the package file you want to use to the belonging array.
+To do so, you can use the `uglify` (for JS) or `cssmin` (for CSS) method of the `BambeeGrunt` class inside the `Gruntfile.coffee`. 
+```
+bambeeGrunt.cssmin ([
+  'path/to/style.css'
+  'path/to/second-style.css'
+]), bambeeGrunt.appConfig.dist + '/css/vendor.min.css', 'bower_components/'
 
-For further documentation of the [uglify](https://github.com/gruntjs/grunt-contrib-uglify) or [cssmin](https://github.com/gruntjs/grunt-contrib-cssmin) tasks, visit their GitHub repositories.
+bambeeGrunt.uglify ([
+  'path/to/script.js'
+  'path/to/second-script.js'
+]), bambeeGrunt.appConfig.dist + '/js/vendor.min.js', 'bower_components/'
+```
+
+For further documentations, have a look at the [BambeeGrunt](https://github.com/MBV-Media/Bambee-WordPress-Theme/blob/master/lib/bambee-grunt/index.js) class.
+
+For further documentation of the [uglify](https://github.com/gruntjs/grunt-contrib-uglify) or [cssmin](https://github.com/gruntjs/grunt-contrib-cssmin) Grunt tasks, visit their GitHub repositories.
 
 ***
 
