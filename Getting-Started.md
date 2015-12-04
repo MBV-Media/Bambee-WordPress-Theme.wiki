@@ -6,6 +6,19 @@ The prefered method to install the *Bambee-WordPress-Theme* is to use the [Bambe
 
 Like a real gentleman, Yeoman will ask you some questions about the theme you are going to create. Answer them and he will deliver you a ready-to-go *Bambee-WordPress-Theme*.
 
+If you don't use yeoman, you can install it by yourself:
+```
+$ git clone git@github.com:MBV-Media/Bambee-WordPress-Theme.git
+$ cd Bambee-WordPress-Theme
+$ npm install
+$ bower install
+$ bundle install
+$ cd src
+$ composer install
+$ cd ..
+```
+
+
 # Develop
 The get you developement started, run the `grunt` command.
 
