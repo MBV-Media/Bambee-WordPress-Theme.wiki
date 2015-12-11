@@ -13,7 +13,7 @@ For example, if you have multiple different social media icons, your `img` direc
 
 To create a sprite with all images inside the `socials` directory, create a new `sprite-map` in the first line of the `css/partials/_base.scss` file.
 ```sass
-$socials: sprite-map('sprite/socials/*.png');
+$socials: sprite-map('sprites/socials/*.png');
 ```
 
 # Use a sprite the Bambee way
