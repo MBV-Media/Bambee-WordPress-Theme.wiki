@@ -37,10 +37,10 @@ Following arguments can be passed to the shortcode:
 ```
 
 # Add custom shortcodes
-1. Create a new class named by the shortcode you want to add in the _src/lib/shortcode_ directory
+1. Create a new class, named by the shortcode you want to add, in the _src/lib/shortcode_ directory
 2. Extend the **BambeeShortcode**-class
 3. Implement the **handleShorcode**-method with your shortcode logic
 4. (optional) Use the **addAttribute**-method inside the class constructor to define which attributes your shortcode supports
 5. (optional) If you want the shortcode name to differ from the class name, e.g. it should contain hyphens, implement the **getShortcodeAlias**-method and return the name you want.
 
-That's it. You don't need to worry about adding the shortcode to Wordpress. Bambee will handle that for you.
+That's it. You don't need to worry about adding the shortcode to Wordpress. Bambee will handle it for you.
