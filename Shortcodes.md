@@ -1,6 +1,5 @@
-The *Bambee-WordPress-Theme* ships with a few default shortcodes. If you want to add new ones, do so in the `Inc\CustomWebsite` class, right after the `parent::__construct()` call.
-
 # Default shortcodes
+The *Bambee-WordPress-Theme* ships with a few default shortcodes.
 ## page-link
 The `page-link` shortcode can be used to get a parmalink by the `post_ID`.
 ```
@@ -36,3 +35,12 @@ Following arguments can be passed to the shortcode:
 ```
 [row][col small=12 medium=6 large=4]Lorem ipsum dolor sit amet...[/col][/row]
 ```
+
+# Add custom shortcodes
+1. Create a new class named by the shortcode you want to add in the _src/lib/shortcode_ directory
+2. Extend the **BambeeShortcode**-class
+3. Implement the **handleShorcode**-method with your shortcode logic
+4. (optional) Use the **addAttribute**-method in the class constructor to the attributes your shortcode supports
+5. (optional) If you want the shortcode name to differ from the class name, e.g. it should contain hyphens, implement the **getShortcodeAlias**-method and return the name you want.
+
+That's it. You don't need to worry about adding the shortcode to Wordpress. Bambee will handle that for you.
