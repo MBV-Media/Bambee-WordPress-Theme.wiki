@@ -4,25 +4,14 @@ By default, there are tree core data fields availables:
 - address
 - email
 - phone
+- gmapsApiKey
+- lat
+- lng
 - googleTrackingCode
 
-If you want to customize the core data fields, use the `coreDataFields` property of the `Inc\BambeeAdmin` class.
-This can be done in the `Lib\CustomAdmin` class inside the `__construct`, right before the `parent::__construct()` call.
-```php
-public function __construct() {
-    $this->coreDataFields = array(
-            'service' => array(
-                    'type' => 'textarea',
-                    'title' => __( 'Service', TextDomain ),
-                    'default' => '',
-                    'multilang' => true
-            )
-    );
-    parent::__construct();
-}
-```
+If you want to add core data fields, call the `getCoreDataPage` method of the `MBVMedia\BambeeAdmin` class to receive an `MagicAdminPage\MagicAdminPage` object representing the core data page. Make use of it's `addField` or `addFields` method to add any custom field.
 
-The core data can either be accessed through the [coredata shortcode](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Shortcodes#coredata) or the `coreData` property of the `Inc\BambeeWebsite` class.
+The core data can either be accessed through the [coredata shortcode](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Shortcodes#coredata) or the `getCoreData` method of the `MBVMedia\BambeeWebsite` class.
 
 ***
 
