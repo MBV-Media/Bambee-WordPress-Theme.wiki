@@ -1,4 +1,7 @@
-# Grunt
+# Gulp
+If you haven't used [Gulp](http://gulpjs.com/) before, be sure to check out the [Getting Started](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) guide, as it explains how to create a [Gulpfile](https://gulp.readme.io/docs/sample-gulpfile) as well as install and use Gulp plugins. Once you're familiar with that process, you can start developing with this theme.
+
+# Grunt (pre 2.0.0)
 If you haven't used [Grunt](http://gruntjs.com/) before, be sure to check out the [Getting Started](http://gruntjs.com/getting-started) guide, as it explains how to create a [Gruntfile](http://gruntjs.com/sample-gruntfile) as well as install and use Grunt plugins. Once you're familiar with that process, you can start developing with this theme.
 
 # Install
