@@ -1,4 +1,4 @@
-The *Bambee-WordPress-Theme* makes use of the gulp plugin `spritesmith-multi`.
+The *Bambee-WordPress-Theme* makes use of the gulp plugin [`spritesmith-multi`](https://www.npmjs.com/package/gulp.spritesmith-multi).
 
 # Create a sprite
 Spritesmith has the power to create sprites for a collection of single images (`*.png`) grouped by directories.
