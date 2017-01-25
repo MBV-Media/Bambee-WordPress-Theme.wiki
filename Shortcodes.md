@@ -47,5 +47,5 @@ That's it. You don't need to worry about adding the shortcode to Wordpress. Bamb
 
 # Extend existing shortcodes
 1. Create a new class, with the same name as the one you want to modify, in the _src/lib/shortcode_ directory
-2. Extend the **\MBVMedia\Shortcode\_NameOfShortcodeClassToModify**-class
+2. Extend the **\MBVMedia\Shortcode\_NameOfShortcodeClassToModify_**-class
 3. Override the methods you wish to modify with your shortcode logic
