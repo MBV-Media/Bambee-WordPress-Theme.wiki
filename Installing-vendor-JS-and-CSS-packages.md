@@ -61,25 +61,35 @@ Installed packages are located in the `bower_components` directory.
     - bower.json
     - package.json
 
-You could either make use of them by enqueueing them, one by one, with the *Bambee-WordPress-Theme*s [enqueue properties](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Enqueueing-Scripts-&-Styles), or, even better, by concatenating them into the the `js/vendor.min.js` (for JS) or `css/vendor.min.css` (for CSS) file. 
+You could either make use of them by enqueueing them, one by one, with the *Bambee-WordPress-Theme*s [enqueue methods](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/Enqueueing-Scripts-&-Styles), or, even better, by concatenating them into the the `js/vendor.min.js` (for JS) or `css/main.min.css` (for CSS) file. 
 
-To do so, you can use the `uglify` (for JS) or `cssmin` (for CSS) method of the `BambeeGrunt` class inside the `Gruntfile.coffee`. 
+## Adding vendor JS to the `vendor.min.js`
+Simply add the path of your vendor JS files to the `/src/js/vendor.js.json`. It contains an array of JSON objects which hold the path information to the JS files. The path set to the `cwd` property will be prepended to each path in the `files` array.
 ```
-bambeeGrunt.cssmin ([
-  'path/to/style.css'
-  'path/to/second-style.css'
-]), bambeeGrunt.appConfig.dist + '/css/vendor.min.css', 'bower_components/'
+[
+  {
+    "cwd": "bower_components/",
+    "files": [
+      "modernizr/modernizr.js",
+      "foundation-sites/dist/foundation.js"
+    ]
+  },
+  {
+    "cwd": "path/to/some/other/vendor/files/",
+    "files": [
 
-bambeeGrunt.uglify ([
-  'path/to/script.js'
-  'path/to/second-script.js'
-]), bambeeGrunt.appConfig.dist + '/js/vendor.min.js', 'bower_components/'
+    ]
+  }
+]
 ```
-
-For further documentations, have a look at the [BambeeGrunt](https://github.com/MBV-Media/Bambee-WordPress-Theme/blob/master/lib/bambee-grunt/index.js) class.
-
-For further documentation of the [uglify](https://github.com/gruntjs/grunt-contrib-uglify) or [cssmin](https://github.com/gruntjs/grunt-contrib-cssmin) Grunt tasks, visit their GitHub repositories.
-
+## Adding vendor CSS to the `main.min.css`
+Adding vendor CSS is even simpler. Just add an `@import` rule to your `main.min.css`. Due to `/bower_components` is set as an include path all imports of bower_components can just start with the package name.
+```
+// Third-party
+/* bower_components */
+@import 'compass-mixins/lib/compass';
+@import 'normalize-css/normalize';
+```
 ***
 
 Inspired by the [Getting started with Bower Guide](http://blog.teamtreehouse.com/getting-started-bower)
