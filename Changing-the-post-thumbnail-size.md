@@ -1,1 +1,1 @@
-To change the size of post-thumbnails, call the `setPostThumbnailWidth`, `setPostThumbnailHeight` or `setPostThumbnailCrop` properties of the `MBVMedia\Bambee` class.
+To change the size of post-thumbnails, call the `setPostThumbnailWidth`, `setPostThumbnailHeight` or `setPostThumbnailCrop` methods of the `Lib\CustomBambee` class.
