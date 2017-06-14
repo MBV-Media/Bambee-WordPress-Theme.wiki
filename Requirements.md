@@ -1,4 +1,4 @@
-To get started with the *Bambee-WordPress-Theme*, the following requirements need to be installed:
+To get started with the *Bambee-WordPress-Theme*, the following requirements need to be installed on your development system:
 - [npm](https://www.npmjs.com/)
 - [bower](http://bower.io/)
 - [gulp](http://gulpjs.com/)
