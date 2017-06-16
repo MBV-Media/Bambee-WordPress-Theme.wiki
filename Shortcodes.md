@@ -12,12 +12,6 @@ The `coredata` shortcode can be used to get data set on the [Core data page](htt
 Call us! [coredata]phone[/coredata]
 ```
 
-## globaldata
-The `globaldata` shortcode can be used to get data set on the [Global data page](https://github.com/MBV-Media/Bambee-WordPress-Theme/wiki/the-global-data-page).
-```
-[globaldata]newsticker[/globaldata] 
-```
-
 ## row
 The `row` shortcode can be used to generate a Foundation row wrapping the content.
 ```
