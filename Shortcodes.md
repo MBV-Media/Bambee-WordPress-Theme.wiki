@@ -1,5 +1,13 @@
 # Default shortcodes
 The *Bambee-WordPress-Theme* ships with a few default shortcodes.
+
+## aspect-ratio
+The aspect-ratio shortocde creates an element with responsive aspect ratio. It's content will keep the ratio on resize.
+
+```
+[aspect-ratio ration="16:9"]<video src="myVideo.mp4"></video>[/aspect-ratio]
+```
+
 ## page-link
 The `page-link` shortcode can be used to get a parmalink by the `post_ID`.
 ```
