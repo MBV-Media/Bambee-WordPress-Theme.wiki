@@ -11,14 +11,18 @@
 
 [[Enqueueing Scripts & Styles]]
 
+[[Changing the featured image size]]
+
 [[Customizing the comments template(s)]]
 
 [[Registering a new nav menu]]
 
-[[The Core data page]]
+[[Sprites]]
 
 [[Shortcodes]]
 
-[[Changing the post thumbnail size]]
+[[Adding meta boxes to the post edit screens]]
 
-[[Sprites]]
+[[Adding theme options]]
+
+[[Controlled templates]]

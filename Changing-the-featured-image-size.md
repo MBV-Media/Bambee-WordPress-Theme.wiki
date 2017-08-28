@@ -1,0 +1,1 @@
+Bambee adds the additional fields for `width`, `height` and `crop` to the media settings screen in your Wordpress admin.
