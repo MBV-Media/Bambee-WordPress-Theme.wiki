@@ -27,6 +27,6 @@
 
 [[Controlled templates]]
 
-[[Customizing SCSS- and Coffee-linting]]
+[[Customizing SCSS- and Coffee- linting]]
 
 [[Updatung the core]]
