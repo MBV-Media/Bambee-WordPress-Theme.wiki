@@ -87,7 +87,7 @@ Simply add the path of your vendor JS files to the `/src/js/vendor.js.json`. It 
 Sometimes you may want to split up your vendor javascript into separate files. E.g. a default `vendor.min.js` and a `vendor-mobile.min.js` which contains javascript that is only needed for mobile devices.
 
 To do so you just need to create a new json file in the `/src/js` directory with the same internal structure as the `vendor.js.json`.
-It's name needs to be prefixed with *vendor* and suffixed with *.js.json*
+It's name needs to be prefixed with **vendor** and suffixed with **.js.json**
 
 ## Adding vendor CSS to the `main.min.css`
 Adding vendor CSS is even simpler. Just add an `@import` rule to your `main.min.css`. Due to `/bower_components` is set as an include path all imports of bower_components can just start with the package name.

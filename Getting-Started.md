@@ -44,3 +44,5 @@ $ gulp --dev
 - [[Adding meta boxes to the post edit screens]]
 - [[Adding theme options]]
 - [[Controlled templates]]
+- [[Customizing SCSS- and Coffee-linting]]
+- [[Updatung the core]]

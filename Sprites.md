@@ -34,4 +34,4 @@ Once you run `gulp` one sprite will be created out of each subdirectory of the s
 }
 ```
 
-*Attantion* the `sprites` directory is not watched by the `watch` task
+**Note**: the `sprites` directory is not watched by the `watch` task
